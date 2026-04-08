@@ -1,0 +1,36 @@
+{
+  "name": "vue3-web-app",
+  "private": true,
+  "packageManager": "pnpm@10.27.0",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint --ext .js,.mjs,.ts,.mts,.vue {apps,packages}",
+    "lint:fix": "eslint --ext .js,.mjs,.ts,.mts,.vue {apps,packages} --fix",
+    "format": "prettier --write \"{apps,packages}/**/*.{js,mjs,ts,mts,vue,json,css,less,scss,html,md}\" \"*.{js,mjs,ts,mts,json,md}\"",
+    "format:check": "prettier --check \"{apps,packages}/**/*.{js,mjs,ts,mts,vue,json,css,less,scss,html,md}\" \"*.{js,mjs,ts,mts,json,md}\"",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{js,mjs,ts,mts,vue}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,css,less,scss,html,md}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@typescript-eslint/eslint-plugin": "^8.58.2",
+    "@typescript-eslint/parser": "^8.58.2",
+    "eslint": "^10.2.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-vue": "^10.8.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.8.1",
+    "typescript-eslint": "^8.58.2"
+  }
+}

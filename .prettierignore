@@ -1,0 +1,14 @@
+node_modules/
+dist/
+public/charting_library/
+src/charting_library/
+*.min.js
+*.bundle.js
+package-lock.json
+yarn.lock
+coverage/
+build/
+.DS_Store
+*.log
+*.md
+

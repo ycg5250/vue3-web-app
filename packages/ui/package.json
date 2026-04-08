@@ -1,0 +1,9 @@
+{
+  "name": "@workspace/ui",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./components/*": "./components/*",
+    ".": "./index.ts"
+  }
+}
