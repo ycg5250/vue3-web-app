@@ -4,6 +4,24 @@ import { fileURLToPath } from 'node:url';
 export default defineNuxtConfig({
     compatibilityDate: '2025-07-15',
     devtools: { enabled: true },
+    app: {
+        head: {
+            script: [
+                {
+                    async: true,
+                    src: 'https://www.googletagmanager.com/gtag/js?id=G-5EPMYBLBCJ',
+                },
+                {
+                    innerHTML: `
+                        window.dataLayer = window.dataLayer || [];
+                        function gtag(){dataLayer.push(arguments);}
+                        gtag('js', new Date());
+                        gtag('config', 'G-5EPMYBLBCJ');
+                    `,
+                },
+            ],
+        },
+    },
     devServer: {
         port: 5173,
     },
